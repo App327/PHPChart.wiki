@@ -17,7 +17,9 @@
 
 Для этого введите в свой файл `test.php` следующую строку кода:
 
-`require_once $_SERVER["DOCUMENT_ROOT"].'/dist/libs/phpChart/main.php';`
+```require_once $_SERVER["DOCUMENT_ROOT"].'/dist/libs/phpChart/main.php';```
+
+> При необходимости, замените путь `/dist/libs/phpChart` на тот, в который был помещён файл `main.php`, если он был перемещён из папки `/dist/libs/phpChart`.
 
 Эта строка кода подключает файл `main.php`. Это основной файл библиотеки PHPChart.
 
